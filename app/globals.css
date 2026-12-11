@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #111014;
+  --bg-surface: #18171c;
+  --bg-elevated: #211f26;
+  --border-subtle: #2c2a35;
+  --text-primary: #f5f2eb;
+  --text-secondary: #9d98aa;
+  --accent-gold: #e5b24c;
+  --accent-gold-hover: #f0c265;
+  --accent-dark-text: #141216;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+}
